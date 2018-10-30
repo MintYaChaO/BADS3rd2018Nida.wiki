@@ -1,6 +1,6 @@
 Dr.Tiravat (To) Assavapokee
 ***
-Big Data & Related Technologies
+Big Data & Related Technologies<br>
  Internet > Mobility > Social Media > AI&ML > Big Data & Analytics
 
 เนื่องจาก Tecnology มีการพัฒนาขึ้นอย่างรวดเร็ว ทำให้มี Data เพิ่มมากขึ้น ข้อมูลที่เก็บอยู่ในรูปของ Transaction ลดน้อยลงเพราะว่าเริ่มมีการเก็บข้อมูลเป็นอย่างอื่นเช่นรูปภาพ หรือ format อื่นๆมากขึ้น และเพราะ Data ที่มากขึ้นเลยทำให้ต้องการ Volumn และ Velocity มากขึ้นจึงต้องหาทาง Manage Data ให้ได้จึงมีแนวคิดของ Data Lake ขึ้นมาเพื่อที่ให้สามารถนำข้อมูลไปวิเคราะห์ได้ แต่ก็ยังมีปัญหาอยู่ที่ Data ที่มากมายนั้นยังมีการไหลเข้ามาอยู่ตลอดจึงต้องมี program มาใช้เพื่อควบคุมข้อมูลที่หลากหลายให้อยู่ในรูปแบบที่นำไปใช้งานได้
@@ -8,7 +8,7 @@ Big Data & Related Technologies
 Ant Financial ในประเทศจีนสามารถเอาพฤติกรรมการออนไลน์ของชาวจีนเพื่อนนำไปหา credit scoring ที่ได้รับความน่าเชื่อถืออย่างมากได้ แม้ว่าคนคนนั้นจะไม่เคยมีข้อมูลเกี่ยวกับ credit มาก่อน
 
 Data science & AI
- AI -> ML -> Deep learning
+<br> AI -> ML -> Deep learning
 AI  
 * ระบบเก่า คือระบบ Expert คือเราจะสร้าง rule ให้ Data เอาไปใช้งาน เรียกว่าเป็นแบบ Supervised learning เช่นพวก Regression ,Classification เป็นต้น
 * ระบบใหม่จะเป็นแบบ Unsupervised learning โดยเอาแค่ Data และคำตอบให้ AI ไปหา rule เอง (เป็นการสร้าง Model) วิธีนี้ยิ่งมี Data มากก็จะยิ่งทำให้ AI ฉลาดขึ้น
