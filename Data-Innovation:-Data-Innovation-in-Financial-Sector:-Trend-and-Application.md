@@ -1,4 +1,4 @@
-Dr.Tiravat (To) Assavapokee
+ดร. ธีรวัฒน์ อัศวโภค
 ***
 Big Data & Related Technologies<br>
  Internet > Mobility > Social Media > AI&ML > Big Data & Analytics
