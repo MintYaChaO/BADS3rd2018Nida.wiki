@@ -15,7 +15,7 @@ ASConference and 3rd BADS 2018 at NIDA (29-31 Oct 2018)
 * <a href="https://github.com/MintYaChaO/BADS3rd2018Nida/wiki/Artificial-intelligence-under-context-of-Thailand-4.0">Artificial intelligence under context of Thailand 4.0</a>
 * <a href="https://github.com/MintYaChaO/BADS3rd2018Nida/wiki/Data-Innovation:-Data-Innovation-in-Financial-Sector:-Trend-and-Application">Data Innovation: Data Innovation in Financial Sector: Trend and Application</a>
 * <a href="https://github.com/MintYaChaO/BADS3rd2018Nida/wiki/Airline-analytics">Airline analytics</a>
-* <a href="">AI และ ผู้สูงอายุ</a>
+* <a href="https://github.com/MintYaChaO/BADS3rd2018Nida/wiki/AI-%E0%B9%81%E0%B8%A5%E0%B8%B0-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B9%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A2%E0%B8%B8">AI และ ผู้สูงอายุ</a>
 * <a href="">การถือครองบ้านและที่อยู่อาศัยของของผู้สูงอายุไทย : Markov Chain Analysis</a>
 * <a href="">Cognitive decline among Thai elderly: Multiperspective theory</a>
 * <a href="">เริ่มเรียน Data Science ด้วยตัวเองอย่างไร?</a>
