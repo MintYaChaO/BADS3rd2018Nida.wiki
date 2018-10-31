@@ -23,5 +23,5 @@ Motivations:
 แหล่งอ่านหนังสือแนะนำ
 * Google Play Book (ราคาประมาณ 500-800 THB)
 * MANNING PUBLICATIONS (ลดราคา50%บ่อย)
-* O'REILLY (เดือนละ 35 USD/month) -มี Live Traning ด้วย
+* O'REILLY (เดือนละ 35 USD/month) -> มี Live Traning ด้วย
 
