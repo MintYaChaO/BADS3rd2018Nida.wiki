@@ -17,11 +17,11 @@
 * Impact
 
 General Process<br>
-Input -> Verify -> Prepared -> Reports & Analyze<br>
-  ^        ^                        ^<br>
-  |        |                      Data science/Business Analytics<br>
-  |        เอา AI ไปช่วย Verify และจัดเรียงข้อมูล<br>
-ใช้ AI เข้าช่วยในการแปลงข้อมูลจาก media เป็น text<br>
+`Input -> Verify -> Prepared -> Reports & Analyze
+  ^        ^                        ^
+  |        |                      Data science/Business Analytics
+  |        เอา AI ไปช่วย Verify และจัดเรียงข้อมูล
+ใช้ AI เข้าช่วยในการแปลงข้อมูลจาก media เป็น text`
 
 การแปลงข้อมูลจาก media เป็น text ใช้ OCC ของ Nectec จะได้คำมา (อาจจะยังอ่านไม่ออก) ก็นำไปทำ Text Visturization และ Text Detact ไปเทียบกับชุดข้อมูลว่ามีคำไหนใกล้เคียงแล้วคำนั้นหมายถึง Dabit หรือ Credit โดยชุดข้อมูลที่นำมาเทียบจะแบ่งไปตาม Field ของธุรกิจของลูกค้า<br>
 
