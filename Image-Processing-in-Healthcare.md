@@ -5,12 +5,14 @@ Medical Imaging<br>
 
 Image เป็น Unstracture Data ดังนั้นจึงแปลค่าจากภาพให้เป็น Matrix โดยขึ้นอยู่กับ bit โดยภาพสีจะเป็น Matrix 3 อันซ้อนกัน (RGB)
 
+
 Image Processing Techniques<br>
 * ทำ Contrast Stretching ปรับ Dynamic range if gray levels
 * Intensity Histogram ทำ Enhanced Image  ใช้กับ Binary Image
 โดยเป็นการเอา matrix เข้าไประบาย บน matrix ต้นแบบ (เหมือนเอาไปเข้าสมการ(Convolutional Operator) ทำให้ได้ matrix ใหม่ โดยมาก matrix ใหม่จะมีขนาดเล็กลงกว่าเดิม สามารถแก้ไขได้โดยการ Padding ภาพออกไป)
 * Edge Detection นิยมใช้ในการสร้างขอบให้รูป
 * multiple step spatial enhancement ใช้หลายภาพมารวมกันจนได้ output ที่ต้องการ
+
 
 Partitioning<br>
 * Image Segmentation
@@ -23,6 +25,7 @@ Task<br>
 Transformation<br>
 * Negative Transformation
 ** ตัวอย่างจากภาพ Mammogram ใช้สูตร S = (L-1)-r โดย L คือ 2k (k = bit ของรูป)
+
 
 Case study 1<br>
 ปัญหา Mycology Laboratory Location ในไทยมีน้อย มีเพียง 4 แห่งในกรุงเทพ ทำให้บางโรคที่ต้องแข่งกับเวลาการส่งไปมาทำให้ช้าเกินไป จึงสร้าง Model ที่เอาไว้ Predict จากภาพว่าเชื้อที่ส่งมาเป็นตัวไหน โดยส่งรูปเข้าไปให้มัน verify ออกมาแล้วส่งข้อมูลกลับทันที ทำให้รวดเร็วขึ้น ปัจจุบันใช้งานได้ 90%
