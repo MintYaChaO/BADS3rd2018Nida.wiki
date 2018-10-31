@@ -23,6 +23,6 @@ ASConference and 3rd BADS 2018 at NIDA (29-31 Oct 2018)
 -----------------------
 31 Oct 2018
 -----------------------
-* <a href="">How to tell a lie with Data Visualization</a>
-* <a href="">Image Processing: AI in Tech Start-up</a>
-* <a href="">Image Processing in Healthcare</a>
+* <a href="https://github.com/MintYaChaO/BADS3rd2018Nida/wiki/How-to-tell-a-lie-with-Data-Visualization">How to tell a lie with Data Visualization</a>
+* <a href="https://github.com/MintYaChaO/BADS3rd2018Nida/wiki/Image-Processing:-AI-in-Tech-Start-up">Image Processing: AI in Tech Start-up</a>
+* <a href="https://github.com/MintYaChaO/BADS3rd2018Nida/wiki/Image-Processing-in-Healthcare">Image Processing in Healthcare</a>
