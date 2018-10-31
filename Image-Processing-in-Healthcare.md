@@ -16,15 +16,15 @@ Image Processing Techniques<br>
 
 Partitioning<br>
 * Image Segmentation<br>
- * Active Contour ใช้สร้างเส้นไปตามขอบของรูปที่ไม่ใช่รูปทรงทางคณิตศาสตร์
+ - Active Contour ใช้สร้างเส้นไปตามขอบของรูปที่ไม่ใช่รูปทรงทางคณิตศาสตร์
 
 Task<br>
 * Denoising<br>
-* median filter
+ - median filter
 
 Transformation<br>
 * Negative Transformation<br>
- * ตัวอย่างจากภาพ Mammogram ใช้สูตร S = (L-1)-r โดย L คือ 2k (k = bit ของรูป)
+ - ตัวอย่างจากภาพ Mammogram ใช้สูตร S = (L-1)-r โดย L คือ 2k (k = bit ของรูป)
 
 
 Case study 1<br>
